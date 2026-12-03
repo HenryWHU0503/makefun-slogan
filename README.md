@@ -1,2 +1,1 @@
-# makefun-slogan
-make.fun entry for One-Line Slogan for make.fun
+This is a make.fun entry, main.py will be added by Muse.
